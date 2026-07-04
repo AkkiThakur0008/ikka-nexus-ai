@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>IKKA AI // Global Network</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <!-- Premium App Layout -->
+    <div class="app-layout">
+        
+        <!-- Header -->
+        <header class="glass-header">
+            <div class="brand-group">
+                <div class="ai-avatar">🧿</div>
+                <div>
+                    <h1 class="brand-name">IKKA <span class="badge">NEXUS</span></h1>
+                    <p class="status-text" id="status-text">Connected to Global Matrix</p>
+                </div>
+            </div>
+            <button id="speaker-btn" class="icon-btn active" title="Toggle AI Voice">🔊</button>
+        </header>
+
+        <!-- Chat Area -->
+        <main class="chat-container" id="chat-box">
+            <div class="msg ai-msg">
+                Hello! I am IKKA. You can ask me about the universe, coding, weather, or just attach a file for me to analyze. How can I help you today?
+            </div>
+        </main>
+
+        <!-- Input Area (Company Level) -->
+        <footer class="glass-footer">
+            <!-- File Preview Area (Hidden by default) -->
+            <div id="file-preview-container" class="hidden">
+                <img id="image-preview" src="" alt="preview">
+                <button id="remove-file-btn">❌</button>
+            </div>
+
+            <div class="input-master-wrapper">
+                <label for="file-upload" class="icon-btn action-btn" title="Attach File">📎</label>
+                <input type="file" id="file-upload" accept="image/*" hidden>
+                
+                <input type="text" id="text-input" class="main-input" placeholder="Ask anything, anywhere..." autocomplete="off">
+                
+                <button id="mic-btn" class="icon-btn action-btn mic" title="Hold to Speak">🎙️</button>
+                <button id="send-btn" class="icon-btn primary-btn" title="Send">⬆️</button>
+            </div>
+
+            <!-- THE EXCLUSIVE AKKI FOOTER -->
+                <div class="akki-signature">
+    A test project by <strong>Akki</strong> ⚡
+</div>
+        </footer>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
